@@ -1,15 +1,15 @@
 :root {
   color-scheme: light dark;
-  --bg: #f5f3fa;
+  --bg: #f4f1ea;
   --surface: #fff;
-  --ink: #242034;
-  --muted: #625a70;
-  --accent: #6552c8;
-  --line: #e1dcea;
-  --mint: #337b65;
-  --wash: #ede8fa;
-  --mintwash: #e6f3ee;
-  --shadow: 0 24px 70px #3e2c7010;
+  --ink: #1f2b26;
+  --muted: #56625b;
+  --accent: #2f6657;
+  --line: #e4ded1;
+  --mint: #2f6657;
+  --wash: #e6eee8;
+  --mintwash: #f3e9d3;
+  --shadow: 0 24px 70px #1f4a3f1a;
   font-family:
     ui-sans-serif,
     system-ui,
@@ -324,19 +324,19 @@ footer {
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #12111a;
-    --surface: #211f2b;
-    --ink: #f5f2fa;
-    --muted: #c1b8ce;
-    --accent: #b5a7ff;
-    --line: #413b50;
-    --mint: #8dcab7;
-    --wash: #332a4f;
-    --mintwash: #1e332b;
+    --bg: #121815;
+    --surface: #1d2521;
+    --ink: #f1f4ef;
+    --muted: #b7c4bd;
+    --accent: #9ccfbc;
+    --line: #35413b;
+    --mint: #9ccfbc;
+    --wash: #27352f;
+    --mintwash: #2e2a1d;
     --shadow: 0 24px 70px #0003;
   }
   .button {
-    color: #211f2b;
+    color: #1d2521;
   }
   .button.secondary {
     color: var(--ink);
